@@ -1,0 +1,19 @@
+# python-storefront-magic-link
+
+> A Python storefront workflow for passwordless customer sign-in and order updates.
+
+## What this repository proves
+
+User outcome: Shows a typed order decision beside a concise Infrai request boundary.
+Use case: storefront auth
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc`
+
+Infrai capabilities used: auth.user.create, auth.session.create, email.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_magic_link_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
